@@ -1,0 +1,8 @@
+{
+  "appId": "com.gulftower.app",
+  "appName": "GulfTower",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

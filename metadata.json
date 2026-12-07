@@ -1,0 +1,6 @@
+{
+  "name": "مستودع رخام — نظام الجرد والمخزون",
+  "description": "تطبيق جرد وإدارة مستودع الرخام والجرانيت للأندرويد والويب مع بحث فوري وتعديل الكميات والأسعار واستيراد الجرد اليومي من ملفات إكسل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
